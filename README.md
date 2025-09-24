@@ -8,6 +8,10 @@ on the ideal type and quantity of fertilizer required, enabling farmers to avoid
 Using machine learning algorithms and data analytics, the solution personalizes recommendations,
 ensuring nutrients are supplied in line with environmental and crop demands. This approach will
 promote soil health, enhance crop yields, and increase farmers' income through sustainable practices.
-The software aligns with the Ministry of Agriculture and Farmers Welfare’s initiatives for eco-friendly
-agriculture and rural development, benefiting farmers and supporting national priorities for food
-security and environmental conservation.
+
+To Execute this we need:
+1.clone the repository
+2.open the project file in googlecolab
+3.now open the google drive and upload the crop.csv file to Mydrive
+
+After these steps the project is ready to run execute the cells one by one in a sequential order
